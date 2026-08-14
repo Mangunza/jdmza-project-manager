@@ -1,0 +1,32 @@
+.container {
+  width: 320px;
+
+  padding: var(--jm-space-lg);
+
+  border: 1px solid var(--jm-color-border);
+  border-radius: var(--jm-radius-lg);
+
+  background: var(--jm-color-background);
+
+  text-align: center;
+}
+
+.image {
+  width: 120px;
+  height: 120px;
+
+  margin-bottom: var(--jm-space-md);
+
+  border-radius: var(--jm-radius-round);
+
+  object-fit: cover;
+}
+
+.profession {
+  margin: 0 0 var(--jm-space-lg);
+
+  color: var(--jm-color-textSecondary);
+
+  font-family: var(--jm-font-fontFamily);
+  font-size: var(--jm-font-body);
+}

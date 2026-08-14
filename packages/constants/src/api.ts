@@ -1,0 +1,6 @@
+export const API = {
+  VERSION: "v1",
+  TIMEOUT: 30000,
+  DEFAULT_PAGE_SIZE: 10,
+  MAX_PAGE_SIZE: 100,
+};

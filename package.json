@@ -1,0 +1,31 @@
+{
+  "name": "jdmza-project-manager",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "private": true,
+
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+
+  "scripts": {
+    "dev:web": "npm run dev --workspace=jdmza-web",
+    "dev:mobile": "npm run start --workspace=jdmza-mobile",
+    "dev:desktop": "npm run dev --workspace=jdmza-desktop",
+
+    "dev": "concurrently \"npm run dev:web\" \"npm run dev:mobile\"",
+
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  },
+
+  "author": "Johnny Durão Mangunza",
+  "license": "ISC"
+}

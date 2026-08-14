@@ -1,0 +1,11 @@
+.name {
+  margin: 0 0 var(--jm-space-md);
+
+  color: var(--jm-color-text);
+
+  font-family: var(--jm-font-fontFamily);
+  font-size: var(--jm-font-h2);
+  font-weight: var(--jm-font-semibold);
+
+  text-align: center;
+}

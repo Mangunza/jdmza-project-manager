@@ -1,0 +1,18 @@
+{
+  "name": "jdmza-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "main": "./src/index.ts",
+  "dependencies": {
+    "@jm/api": "1.0.0",
+    "@jm/ui": "1.0.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}

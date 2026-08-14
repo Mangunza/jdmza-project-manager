@@ -1,0 +1,55 @@
+cat > .gitignore <<'EOF'
+# ============================================================
+# Dependencies
+# ============================================================
+
+node_modules/
+vendor/
+
+# ============================================================
+# Build / generated files
+# ============================================================
+
+dist/
+build/
+coverage/
+
+*.tsbuildinfo
+
+# ============================================================
+# Environment / secrets
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+# ============================================================
+# IDE / OS
+# ============================================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# Expo / React Native
+# ============================================================
+
+.expo/
+.expo-shared/
+
+# ============================================================
+# Laravel
+# ============================================================
+
+backend/laravel-api-jdmza/.env
+backend/laravel-api-jdmza/storage/logs/*
+backend/laravel-api-jdmza/storage/framework/cache/*
+backend/laravel-api-jdmza/storage/framework/sessions/*
+backend/laravel-api-jdmza/storage/framework/views/*
+
+# Local SQLite database
+backend/laravel-api-jdmza/jdmza_project_manager_db
+EOF
